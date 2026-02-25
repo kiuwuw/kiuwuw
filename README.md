@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Rizki Olders
 
-<!--
-**kiuwuw/kiuwuw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Informatics student at Andalas University with strong logic and a focus on building practical software.
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 Informatics student (expected graduate: May)
+- 💡 Interested in Mobile Apps, IoT, and Computer Vision
+- 🧠 Strong problem-solving and logical thinking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- 📱 Mobile App for Chilli Disease Detection
+- 🌫️ IoT-based Air Pollution Monitoring System
+- 🚗 CCTV Speed Detection Application
+
+## Skills
+- Programming: Java, Mobile Development
+- Concepts: Problem Solving, Software Development, Basic System Design
+
+## Currently Learning
+- Advanced App Development
+- Real-world system implementation
+
+## Contact
+- GitHub: kiuwuw
+- Email: rizkimords@gmail.com
+
