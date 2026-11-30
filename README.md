@@ -41,12 +41,8 @@ Software Engineering · Backend & Web Systems · Computer Vision & AI
 ### 🚀 Featured Projects
 | Project | Description | Tech |
 | :--- | :--- | :--- |
-| **Sgrowth** *(Gold Medal – FIMIEX 2025)* | IoT environmental & industrial waste monitoring system with ESP32 & real-time web dashboard | `ESP32` · `REST API` · `SQL` |
-| **CCTV Speed Detection** | AI-based vehicle detection, tracking, and speed estimation system (PT Semen Padang) | `YOLO` · `OpenCV` · `Flask` |
-| **Leaf Disease Detection** | Object detection & CNN classification for Porang & Chili plant leaf diseases | `YOLOv8` · `TensorFlow` · `OpenCV` |
-| **Administrative Letter Automation** | Backend & automated document generation system for government workflows | `Laravel` · `MySQL` |
-| **Spotify Mini Widget** | Lightweight always-on-top Spotify mini player, queue, and lyrics widget for Windows | `Tauri` · `Rust` · `Spotify API` |
-| **Mobile Quran Application** | Offline Android Quran app with local JSON dataset parsing | `Android` · `JSON` |
+| [**Spotify Mini Widget**](https://github.com/kiuwuw/spotify-mini-widget) | Lightweight always-on-top Spotify mini player, queue, and lyrics widget for Windows | `Tauri` · `Rust` · `Spotify API` |
+| [**CCTV Speed Detection**](https://github.com/kiuwuw/SpeedDetection) | AI-based vehicle detection, tracking, and speed estimation system (PT Semen Padang) | `YOLO` · `OpenCV` · `Flask` |
 
 ---
 
