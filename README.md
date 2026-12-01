@@ -1,8 +1,7 @@
 <div align="center">
 
-# Hi there, I'm Rahmad Dwirizki Olders 👋
+# Hi there, I'm Rizki Olders 👋
 
-**Informatics Graduate (Cumlaude, GPA 3.88/4.00) · Andalas University**
 Software Engineering · Backend & Web Systems · Computer Vision & AI
 
 [![GitHub](https://img.shields.io/badge/GitHub-kiuwuw-6e40c9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kiuwuw)
@@ -14,10 +13,9 @@ Software Engineering · Backend & Web Systems · Computer Vision & AI
 ---
 
 ### 🧑💻 About Me
-- 🎓 **Bachelor of Informatics**, Andalas University (2022–2026) — **GPA: 3.88/4.00 (Cumlaude)**
-- 💼 Experience in **AI Development** (PT Semen Padang) and **Web Development** (Pemerintah Provinsi Sumatera Barat)
-- 🛠️ Focused on building **web-based information systems, backend services, REST APIs, and data-driven / Computer Vision applications**
-- 🏆 **Gold Medal – FIMIEX 2025** (Sgrowth IoT Environmental Monitoring)
+- 🎓 Informatics graduate focused on building practical, data-driven software
+- 🛠️ Experienced in **web-based information systems, backend services, REST APIs, and Computer Vision**
+- 🏆 **Gold Medal – FIMIEX 2025**
 
 ---
 
