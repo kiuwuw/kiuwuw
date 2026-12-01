@@ -43,6 +43,7 @@ Software Engineering · Backend & Web Systems · Computer Vision & AI
 | [**Widget Dock**](https://github.com/kiuwuw/widget-dock) | Auto-discovering Edge Dock launcher for Windows desktop widgets | `Tauri` · `Rust` · `Win32 API` |
 | [**Monitor Mini Widget**](https://github.com/kiuwuw/monitor-mini-widget) | Lightweight native Windows system monitor mini widget | `Rust` · `Win32 API` |
 | [**Screen Barrier**](https://github.com/kiuwuw/screen-barrier) | Lightweight Windows screen barrier & focus overlay utility | `Rust` · `Windows` |
+| [**Shutdown Timer**](https://github.com/kiuwuw/shutdown-timer) | Lightweight native Windows Shutdown Timer | `Rust` · `Slint` |
 | [**CCTV Speed Detection**](https://github.com/kiuwuw/SpeedDetection) | AI-based vehicle detection, tracking, and speed estimation system (PT Semen Padang) | `YOLO` · `OpenCV` · `Flask` |
 
 ---
@@ -55,8 +56,8 @@ Software Engineering · Backend & Web Systems · Computer Vision & AI
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kiuwuw&show_icons=true&bg_color=0d1117&title_color=a371f7&icon_color=bc8cff&text_color=e6edf3&border_color=6e40c9" alt="kiuwuw GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiuwuw&layout=compact&bg_color=0d1117&title_color=a371f7&text_color=e6edf3&border_color=6e40c9" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kiuwuw&show_icons=true&theme=radical&hide_border=true" alt="kiuwuw GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiuwuw&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165" />
 </div>
 
 <div align="center">
