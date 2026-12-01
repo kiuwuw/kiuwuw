@@ -2,18 +2,17 @@
 
 # Hi there, I'm Rahmad Dwirizki Olders 👋
 
-**Informatics Graduate (Cumlaude, GPA 3.88/4.00) · Andalas University**  
+**Informatics Graduate (Cumlaude, GPA 3.88/4.00) · Andalas University**
 Software Engineering · Backend & Web Systems · Computer Vision & AI
 
 [![GitHub](https://img.shields.io/badge/GitHub-kiuwuw-181717?style=for-the-badge&logo=github)](https://github.com/kiuwuw)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rizkiolders-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rizkiolders)
-[![Email](https://img.shields.io/badge/Email-rizkiolders%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rizkiolders@gmail.com)
 
 </div>
 
 ---
 
-### 🧑‍💻 About Me
+### 🧑💻 About Me
 - 🎓 **Bachelor of Informatics**, Andalas University (2022–2026) — **GPA: 3.88/4.00 (Cumlaude)**
 - 💼 Experience in **AI Development** (PT Semen Padang) and **Web Development** (Pemerintah Provinsi Sumatera Barat)
 - 🛠️ Focused on building **web-based information systems, backend services, REST APIs, and data-driven / Computer Vision applications**
@@ -42,6 +41,8 @@ Software Engineering · Backend & Web Systems · Computer Vision & AI
 | Project | Description | Tech |
 | :--- | :--- | :--- |
 | [**Spotify Mini Widget**](https://github.com/kiuwuw/spotify-mini-widget) | Lightweight always-on-top Spotify mini player, queue, and lyrics widget for Windows | `Tauri` · `Rust` · `Spotify API` |
+| [**Widget Dock**](https://github.com/kiuwuw/widget-dock) | Auto-discovering Edge Dock launcher for Windows desktop widgets | `Tauri` · `Rust` · `Win32 API` |
+| [**Monitor Mini Widget**](https://github.com/kiuwuw/monitor-mini-widget) | Lightweight native Windows system monitor mini widget | `Rust` · `Win32 API` |
 | [**CCTV Speed Detection**](https://github.com/kiuwuw/SpeedDetection) | AI-based vehicle detection, tracking, and speed estimation system (PT Semen Padang) | `YOLO` · `OpenCV` · `Flask` |
 
 ---
