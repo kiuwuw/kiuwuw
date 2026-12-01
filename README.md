@@ -42,6 +42,7 @@ Software Engineering · Backend & Web Systems · Computer Vision & AI
 | [**Spotify Mini Widget**](https://github.com/kiuwuw/spotify-mini-widget) | Lightweight always-on-top Spotify mini player, queue, and lyrics widget for Windows | `Tauri` · `Rust` · `Spotify API` |
 | [**Widget Dock**](https://github.com/kiuwuw/widget-dock) | Auto-discovering Edge Dock launcher for Windows desktop widgets | `Tauri` · `Rust` · `Win32 API` |
 | [**Monitor Mini Widget**](https://github.com/kiuwuw/monitor-mini-widget) | Lightweight native Windows system monitor mini widget | `Rust` · `Win32 API` |
+| [**Screen Barrier**](https://github.com/kiuwuw/screen-barrier) | Lightweight Windows screen barrier & focus overlay utility | `Rust` · `Windows` |
 | [**CCTV Speed Detection**](https://github.com/kiuwuw/SpeedDetection) | AI-based vehicle detection, tracking, and speed estimation system (PT Semen Padang) | `YOLO` · `OpenCV` · `Flask` |
 
 ---
