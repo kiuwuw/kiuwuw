@@ -1,4 +1,4 @@
-# Hi, I'm Rizki Olders 👋
+# Hi, I'm Rizki Olders
 
 Software Engineering · Backend & Web Systems · Computer Vision & AI
 
@@ -9,9 +9,9 @@ Software Engineering · Backend & Web Systems · Computer Vision & AI
 ---
 
 ### About
-- 🎓 Informatics graduate focused on building practical, data-driven software
-- 🛠️ Experienced in **web-based information systems, backend services, REST APIs, and Computer Vision**
-- 🏆 **Gold Medal – FIMIEX 2025**
+- Informatics graduate focused on building practical, data-driven software
+- Experienced in **web-based information systems, backend services, REST APIs, and Computer Vision**
+- **Gold Medal – FIMIEX 2025**
 
 ### Projects
 - [**Spotify Mini Widget**](https://github.com/kiuwuw/spotify-mini-widget) — Lightweight always-on-top Spotify mini player, queue, and lyrics widget for Windows (`Tauri` · `Rust`)
