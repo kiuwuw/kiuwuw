@@ -7,6 +7,7 @@ Software Engineering · Backend & Web Systems · Computer Vision & AI
 
 [![GitHub](https://img.shields.io/badge/GitHub-kiuwuw-181717?style=for-the-badge&logo=github)](https://github.com/kiuwuw)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rizkiolders-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rizkiolders)
+[![Codeforces](https://img.shields.io/badge/Codeforces-q_mords-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/q_mords)
 
 </div>
 
@@ -57,4 +58,8 @@ Software Engineering · Backend & Web Systems · Computer Vision & AI
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=kiuwuw&show_icons=true&theme=tokyonight&hide_border=true" alt="kiuwuw GitHub stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiuwuw&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</div>
+
+<div align="center">
+  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=q_mords&theme=tokyonight" alt="q_mords Codeforces stats" height="165" />
 </div>
