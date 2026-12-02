@@ -14,6 +14,7 @@ Software Engineering · Backend & Web Systems · Computer Vision & AI
 - **Gold Medal – FIMIEX 2025**
 
 ### Projects
+- [**After Effects MCP**](https://github.com/kiuwuw/after-effects-mcp) — MCP server for automating Adobe After Effects 2022 (`Node.js` · `ExtendScript` · `MCP`)
 - [**Spotify Mini Widget**](https://github.com/kiuwuw/spotify-mini-widget) — Lightweight always-on-top Spotify mini player, queue, and lyrics widget (`Tauri` · `Rust`)
 - [**Widget Dock**](https://github.com/kiuwuw/widget-dock) — Auto-discovering Edge Dock launcher for Windows desktop widgets (`Tauri` · `Rust`)
 - [**Monitor Mini Widget**](https://github.com/kiuwuw/monitor-mini-widget) — Lightweight native Windows system monitor mini widget (`Rust` · `Win32 API`)
